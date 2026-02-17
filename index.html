@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift-Cart-Design</title>
+    <!-- tailwind & daisyui cnd -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<!-- font awesome cdn -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <!-- banner home page -->
+
+     <div class="relative w-11/12 mx-auto max-w-full min-h-[180px] max-[1280px]">
+        <img class="w-full h-screen bg-opacity-10" src="./Assets/banner-image.png" alt="">
+
+       <div class="absolute top-0"> 
+        <h4 class="absolute top-0 w-72 h-7 ml-[500px] sm: text-center">E-Commerce Application Design</h4></div>
+         <div class="navbar bg-base-100 shadow-md absolute top-10 left-10 w-full ">
+    <div class="navbar-start">
+      <a class="btn btn-ghost text-xl ml-32">SwiftCart</a>
+    </div>
+
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a>Home</a></li>
+        <li><a>Product</a></li>
+        <li><a>About</a></li>
+        <li><a>Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-end">
+      <a class="btn btn-primary mr-36"><i class="fa-solid fa-cart-shopping"></i></a>
+    </div>
+    </div>
+        <div class="absolute top-60 left-36">
+            <h1 class="text-3xl font-bold">Best Collection For You</h1>
+        <p class="text-sm font-semibold">Discover the latest trends in fashion, electronics, and more. Shop with <br> confidence and style at SwiftCart</p>
+        <button class="btn btn-primary rounded-xl">Shop Now</button>
+        </div>
+ </div>
+<section class="mt-10 bg-gray-100 p-10 w-11/12 mx-auto">
+<h1 class="text-center font-bold text-4xl">Why Choose Us</h1>
+<p class="text-center from-neutral-400 text-slate-700">We provide the best shopping experience with top-notch service</p>
+<div class="flex gap-6 items-center justify-center m-4  ">
+  <div >
+  <a href=""><i class="fa-regular fa-truck"></i></a>
+  <h1 class="text-xl font-semibold  from-neutral-400 text-slate-700">Fast Delivery</h1>
+  <p class=" from-neutral-400 text-slate-700">Get your orders delivered to <br> your doorstep your quickly and efficiently</p>
+</div>
+<div>
+  <a href=""><i class="fa-regular fa-headphones"></i></a>
+  <h1 class="text-xl font-semibold  from-neutral-400 text-slate-700">24/7 Support</h1>
+  <p class=" from-neutral-400 text-slate-700">Our support team is avaiable <br> around the clock to assist you</p>
+</div>
+<div>
+  <a href=""><i class="fa-solid fa-shield-halved"></i></i></a>
+  <h1 class="text-xl font-semibold  from-neutral-400 text-slate-700">Secure Payment</h1>
+  <p class=" from-neutral-400 text-slate-700">Experience safe and secure<br> transaction with our <br>encrypted payment systems</p>
+</div>
+<div>
+  <a href=""><i class="fa-solid fa-rotate-right"></i></a>
+  <h1 class="text-xl font-semibold  from-neutral-400 text-slate-700">Easy Returns</h1>
+  <p class=" from-neutral-400 text-slate-700">Not satisfied return your <br> products easily within 30 days</p>
+</div>
+</div>
+</section>
+<section class=" bg-gray-100 p-10 w-11/12 mx-auto">
+  <h1 class="text-4xl font-bold mt-8">Trending Now</h1>
+  <div id="product-container"></div>
+</section>
+  <script src="./index.js"></script>    
+</body>
+</html>
